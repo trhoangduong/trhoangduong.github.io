@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hoang Duong Tran | Automation Projects</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f3;color:#112d34;font:17px/1.6 Arial,sans-serif}
+main,nav,footer{width:min(1120px,90%);margin:auto}
+nav,footer,section{display:flex;justify-content:space-between;align-items:center;gap:24px}
+nav,footer{padding:24px 0}
+nav,article,footer{border-bottom:1px solid #ccd6d4}
+a{color:inherit;text-underline-offset:5px}
+nav a{text-decoration:none;margin-left:18px}
+a:hover,summary:hover{color:#008471}
+section{padding:68px 0}section>div{flex:1}
+small,aside{font:bold 13px/1.6 monospace;letter-spacing:1px;color:#006c60}
+h1,h2,h3{line-height:1.06;letter-spacing:-.045em;margin:18px 0}
+h1{font-size:clamp(46px,6vw,83px)}h2{font-size:40px}h3{font-size:28px}
+p,li{color:#405860;max-width:63ch}
+.btn{display:inline-block;background:#006b5f;color:white;padding:12px 21px;border-radius:6px;text-decoration:none;margin-top:10px}
+.btn:hover{background:#12343b;color:white}
+figure{width:44%;margin:0;background:#10343c;border-radius:15px;padding:22px;color:#acecdb}
+svg{width:100%;display:block}figcaption{font:12px monospace;letter-spacing:1px}
+article{display:grid;grid-template-columns:30% 1fr;gap:20px;padding:32px 0}
+article p{margin-top:0}aside{letter-spacing:0}
+summary{cursor:pointer;font-weight:bold;color:#006b5f}li{margin-bottom:10px}
+footer{padding:38px 0}#projects{border-bottom:2px solid;padding-bottom:20px;margin:0}
+@media(max-width:760px){section,article{display:block;padding:35px 0}figure{width:100%;margin-top:35px;padding:14px}nav,footer{font-size:14px;gap:5px}nav a{margin-left:9px}aside{margin-bottom:18px}h2{font-size:32px}}
+</style>
+</head>
+<body>
+<nav><b>HD / TRAN</b><div><a href="#projects">Projects</a><a href="https://github.com/trhoangduong">GitHub ↗</a></div></nav>
+<main>
+<section><div><small>ENGINEERING PORTFOLIO</small>
+<h1>Hoang Duong<br>Tran</h1><h3>Control Systems &amp; Automation</h3>
+<p>Two projects in industrial automation, from controlling liquid level in a batch process to sorting products with machine vision and servo motion.</p>
+<a class="btn" href="#projects">Explore my projects ↓</a></div>
+<figure><figcaption>01 &nbsp; / &nbsp; TANK LEVEL CONTROL</figcaption>
+<svg viewBox="0 0 430 300" role="img" aria-label="Concept diagram of a pump feeding a tank with level feedback to a PID controller">
+<defs><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#386067"/></pattern></defs>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<g fill="none" stroke="#dbf7ef" stroke-width="4"><path d="M12 193H145V56H277V103M196 90V244Q196 256 208 256H346Q358 256 358 244V90"/><circle cx="83" cy="193" r="28" fill="#10343c"/></g>
+<path fill="#56dfbd" d="M71 177L101 193L71 209Z M267 98h20l-10 14Z M202 159H352V248H202Z"/>
+<path fill="none" stroke="#56dfbd" stroke-width="2" stroke-dasharray="6 5" d="M355 159H391V23H83V62M83 106V165"/>
+<rect x="40" y="62" width="86" height="44" rx="5" fill="#56dfbd"/>
+<g text-anchor="middle" font-family="monospace" font-size="17" fill="#e7fffa"><text x="83" y="90" fill="#10343c">PID</text><text x="83" y="248">Pump</text><text x="277" y="206" fill="#10343c">Tank</text><text x="316" y="44">Feedback</text></g></svg>
+<figcaption>CONCEPT DIAGRAM &nbsp; / &nbsp; ECU LAB</figcaption></figure></section>
+<h2 id="projects">Selected projects</h2>
+<article><div><small>01 / EDITH COWAN UNIVERSITY</small><h3>Batch process control</h3><aside>Schneider M580 · Control Expert<br>AVEVA Plant SCADA</aside></div>
+<div><p>I programmed a batch sequence that fills a tank, runs heating and mixing stages, fills it again and drains it. A PID controller adjusts pump speed using level feedback.</p>
+<details><summary>Control logic and fault handling</summary><ul>
+<li>I used SFC to organise the stages and FBD for the PID loop. I modelled tank behaviour in Structured Text and simulated temperature changes for the heating stage.</li>
+<li>I separated local pushbutton commands from remote SCADA commands so only the selected mode could start the process.</li>
+<li>I programmed a five-second delay before switching to a backup pump after a primary pump fault. After a process fault, a reset sends the sequence to draining when the stop condition is clear.</li>
+</ul></details></div></article>
+<article><div><small>02 / HANOI UNIVERSITY OF SCIENCE AND TECHNOLOGY</small><h3>Automated product sorting</h3><aside>Siemens TIA Portal · WinCC<br>Raspberry Pi · Python · OpenCV</aside></div>
+<div><p>For my bachelor’s project, I combined camera-based product inspection with PLC control and servo motion to sort products.</p>
+<details><summary>Vision, motion and communication</summary><ul>
+<li>I processed camera images with Python and OpenCV on a Raspberry Pi.</li>
+<li>I used TIA Portal for the sorting sequence and servo positioning, and WinCC for the operator interface.</li>
+<li>I used Modbus RTU over RS485 to communicate with a variable frequency drive.</li>
+</ul></details></div></article>
+</main>
+<footer>Hoang Duong Tran<a href="https://github.com/trhoangduong">github.com/trhoangduong ↗</a></footer>
+</body></html>

@@ -35,7 +35,7 @@ footer{padding:38px 0}#projects{border-bottom:2px solid;padding-bottom:20px;marg
 <main>
 <section><div><small>ENGINEERING PORTFOLIO</small>
 <h1>Hoang Duong<br>Tran</h1><h3>Control Systems &amp; Automation</h3>
-<p>Two projects in industrial automation, from controlling liquid level in a batch process to sorting products with machine vision and servo motion.</p>
+<p>Four projects in industrial automation and instrumentation, covering batch control, machine vision, motor drives and temperature calibration.</p>
 <a class="btn" href="#projects">Explore my projects ↓</a></div>
 <figure><figcaption>01 &nbsp; / &nbsp; TANK LEVEL CONTROL</figcaption>
 <svg viewBox="0 0 430 300" role="img" aria-label="Concept diagram of a pump feeding a tank with level feedback to a PID controller">
@@ -60,8 +60,21 @@ footer{padding:38px 0}#projects{border-bottom:2px solid;padding-bottom:20px;marg
 <details><summary>Vision, motion and communication</summary><ul>
 <li>I processed camera images with Python and OpenCV on a Raspberry Pi.</li>
 <li>I used TIA Portal for the sorting sequence and servo positioning, and WinCC for the operator interface.</li>
-<li>I used Modbus RTU over RS485 to communicate with a variable frequency drive.</li>
 </ul></details></div></article>
+<article id="vfd"><div><small>03 / ENGINEERING PROJECT 2</small><h3>Motor control over Modbus RTU</h3><aside>Siemens S7-1200 · SINAMICS V20<br>RS485 · SCADA</aside></div>
+<div><p>I connected a Siemens S7-1200 PLC to a SINAMICS V20 variable frequency drive over RS485. I tested motor control and monitoring on physical equipment.</p>
+<details><summary>Drive commands and SCADA monitoring</summary><ul>
+<li>I programmed the PLC to send start, stop and direction commands to the drive using Modbus RTU.</li>
+<li>I tested forward and reverse rotation on the motor.</li>
+<li>I read current, voltage and frequency from the drive and displayed the values on a SCADA screen.</li>
+</ul></details></div></article>
+<article id="additel"><div><small>04 / INSTRUMENTATION</small><h3>Temperature calibration software</h3><aside>C# · .NET · USB<br>Additel temperature calibrator</aside></div>
+<div><p>I built a Windows application to run a series of temperature setpoints on an Additel calibrator, record readings and export the results to Excel.</p>
+<details><summary>USB communication and test sequence</summary><ul>
+<li>I implemented the commands described in the instrument manual to set the target temperature and read the measured temperature over USB.</li>
+<li>I automated the sequence of calibration points so the operator could run multiple setpoints without entering each one manually.</li>
+<li>I added data logging and Excel export so the operator could review the readings after a run.</li>
+</ul><p>I developed the full application myself with AI assistance.</p></details></div></article>
 </main>
 <footer>Hoang Duong Tran<a href="https://github.com/trhoangduong">github.com/trhoangduong ↗</a></footer>
 </body></html>
